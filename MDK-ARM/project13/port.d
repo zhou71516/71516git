@@ -1,0 +1,12 @@
+project13\port.o: ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F/port.c
+project13\port.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/FreeRTOS.h
+project13\port.o: D:\mysoft\kile5\ARM\ARMCC\Bin\..\include\stddef.h
+project13\port.o: D:\mysoft\kile5\ARM\ARMCC\Bin\..\include\stdint.h
+project13\port.o: ../Core/Inc/FreeRTOSConfig.h
+project13\port.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/projdefs.h
+project13\port.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/portable.h
+project13\port.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/deprecated_definitions.h
+project13\port.o: ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F/portmacro.h
+project13\port.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/mpu_wrappers.h
+project13\port.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/task.h
+project13\port.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/list.h
